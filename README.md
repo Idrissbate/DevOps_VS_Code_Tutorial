@@ -11,3 +11,7 @@ This project is created to practise Git and GitHub using the Visual Studio Code 
 - Publish branches to GitHub.
 - Create and review Pull Requests.
 - Merge changes into the main branch.
+
+## Fetch Practice
+
+This section was added directly on GitHub to practise fetching remote changes using Visual Studio Code.
